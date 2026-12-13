@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+.lake/
+lake-manifest.json
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out

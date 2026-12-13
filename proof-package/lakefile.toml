@@ -1,0 +1,6 @@
+name = "shortestPathStability"
+defaultTargets = ["ShortestPath"]
+
+[[lean_lib]]
+name = "ShortestPath"
+srcDir = "lean"
